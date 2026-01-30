@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import logo from "../assets/logo.svg";
 
 export default function Home() {
   return (
@@ -6,7 +7,7 @@ export default function Home() {
         <Header />
         <main>
             <div className="flex justify-center items-center w-full h-[600px] mt-[100px]">
-                <img src="/src/assets/logo.svg" className="item-center p-[50px] md:p-[150px]" alt="Homepage Image"  />
+                <img src={logo} className="item-center p-[50px] md:p-[150px]" alt="Homepage Image" />
             </div>
 
             {/* Releases */}
@@ -15,19 +16,19 @@ export default function Home() {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 ">
                     <div className="bg-white p-4 rounded shadow hover:cursor-pointer hover:shadow-lg">
-                        <img src="/src/assets/logo.svg" alt="Release 1" className="w-full h-auto rounded mb-2  hover:opacity-[0.5]" />
+                        <img src={logo} alt="Release 1" className="w-full h-auto rounded mb-2  hover:opacity-[0.5]" />
                         <h3 className="text-lg font-semibold">Release Title 1</h3>
                         <p className="text-gray-600">Artist Name 1</p>
                         <p className="text-gray-600">Release Date 1</p>
                     </div>
                     <div className="bg-white p-4 rounded shadow hover:cursor-pointer hover:shadow-lg">
-                        <img src="/src/assets/logo.svg" alt="Release 1" className="w-full h-auto rounded mb-2  hover:opacity-[0.5]" />
+                        <img src={logo} alt="Release 1" className="w-full h-auto rounded mb-2  hover:opacity-[0.5]" />
                         <h3 className="text-lg font-semibold">Release Title 1</h3>
                         <p className="text-gray-600">Artist Name 1</p>
                         <p className="text-gray-600">Release Date 1</p>
                     </div>
                     <div className="bg-white p-4 rounded shadow hover:cursor-pointer hover:shadow-lg">
-                        <img src="/src/assets/logo.svg" alt="Release 1" className="w-full h-auto rounded mb-2  hover:opacity-[0.5]" />
+                        <img src={logo} alt="Release 1" className="w-full h-auto rounded mb-2  hover:opacity-[0.5]" />
                         <h3 className="text-lg font-semibold">Release Title 1</h3>
                         <p className="text-gray-600">Artist Name 1</p>
                         <p className="text-gray-600">Release Date 1</p>

@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import logo from "../assets/logo.svg";
 
 export default function Header() {
     const [isOpen, setIsOpen] = useState(false);
@@ -17,11 +18,11 @@ export default function Header() {
             <div className="flex justify-between items-center px-[1rem] md:pr-[3rem] md:pl-[3rem] pt-[10px] pb-[10px]">    
                 {isShown && (            
                     <a href="/">
-                        <img  src="/src/assets/logo.svg" className="hidden md:block md:w-[150px] md:h-[100px] md:px-5 " alt="Logo" />
+                        <img  src={logo} className="hidden md:block md:w-[150px] md:h-[100px] md:px-5 " alt="Logo" />
                     </a>
                 )}
                 <a href="/">
-                    <img  src="/src/assets/logo.svg" className="md:hidden w-[150px] h-[100px] px-5 " alt="Logo" />
+                    <img  src={logo} className="md:hidden w-[150px] h-[100px] px-5 " alt="Logo" />
                 </a>
                 <div className="px-5 w-[150px] h-[100px] "></div>
                 <nav>
